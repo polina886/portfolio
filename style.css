@@ -1,0 +1,127 @@
+:root {
+    --white: #FFFFFF;
+    --black: #000000;
+    --gray: #2F303A;
+    --brown: #757575;
+    --essence: #ECECEC;
+    --beige: #F5F4FA;
+    --blue: #2196F3;
+    --text: #212121;
+    --gold: #EEEEEE;
+}
+
+body {
+    background: var(--white);
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 90%;
+    max-width: 1600px;
+    margin: 0 auto;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+}
+
+.header-logo, .footer-logo {
+    font-family: 'Raleway', sans-serif;
+    font-weight: 700;
+    font-size: 26px;
+    color: var(--blue);
+}
+
+.header-nav-list {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.header-nav-item a {
+    font-weight: 500;
+    font-size: 14px;
+    color: var(--text);
+    text-decoration: none;
+}
+
+.portfolio-banner {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 30px 0;
+}
+
+.portfolio-banner-button {
+    font-weight: 500;
+    font-size: 16px;
+    padding: 10px 20px;
+    cursor: pointer;
+    border: none;
+    background: var(--essence);
+    color: var(--text);
+    border-radius: 4px;
+}
+
+.portfolio-banner-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 0;
+    margin: 0;
+}
+
+.portfolio-banner-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: var(--beige);
+    padding: 10px;
+    border-radius: 8px;
+}
+
+.portfolio-banner-img {
+    width: 100%;
+    height: auto;
+    border-radius: 6px;
+    margin-bottom: 10px;
+}
+
+.portfolio-banner-title {
+    font-weight: 700;
+    font-size: 18px;
+    text-align: center;
+    margin: 5px 0;
+    color: var(--text);
+}
+
+.portfolio-banner-text {
+    font-weight: 400;
+    font-size: 16px;
+    color: var(--brown);
+    text-align: center;
+}
+
+.footer {
+    background: var(--gray);
+    color: var(--white);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px 0;
+    margin-top: 40px;
+}
+
+.footer-text,
+.footer-gmail,
+.footer-number {
+    margin: 5px 0;
+}
